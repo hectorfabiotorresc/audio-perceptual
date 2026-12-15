@@ -1,0 +1,86 @@
+[
+  {
+    "id": "ap_reto",
+    "nombre": "AP Reto",
+    "version": "1.0.0",
+    "descripcion": {
+      "es": "Reto sobre tu propio material: un cambio oculto (EQ, nivel, compresión, espacio, fase) con A/B igualado en sonoridad",
+      "en": "Challenge on your own material: one hidden change (EQ, level, compression, space, phase) with loudness-matched A/B"
+    },
+    "salas": [
+      "s11",
+      "s22",
+      "s23",
+      "s41",
+      "s51",
+      "s52",
+      "s53",
+      "s54",
+      "s81"
+    ],
+    "archivos": {
+      "wclap": "ap_reto.wclap.tar.gz",
+      "vst3": "ap_reto_vst3_mac.zip",
+      "au": "ap_reto_au_mac.zip"
+    }
+  },
+  {
+    "id": "ap_igualar",
+    "nombre": "AP Igualar",
+    "version": "1.0.0",
+    "descripcion": {
+      "es": "Iguala tu cadena (EQ, compresor, reverb) con una referencia oculta y recibe una puntuación de 0 a 100",
+      "en": "Match your chain (EQ, compressor, reverb) to a hidden reference and get a 0-100 score"
+    },
+    "salas": [
+      "s23 n8-10",
+      "s41 n9-10",
+      "s53 n9",
+      "s81 n3-5"
+    ],
+    "archivos": {
+      "wclap": "ap_igualar.wclap.tar.gz",
+      "vst3": "ap_igualar_vst3_mac.zip",
+      "au": "ap_igualar_au_mac.zip"
+    }
+  },
+  {
+    "id": "ap_fallos",
+    "nombre": "AP Fallos",
+    "version": "1.0.0",
+    "descripcion": {
+      "es": "Inyecta fallos (clics, cortes, crepitación, recorte, plosivas, zumbido) en momentos al azar para localizarlos",
+      "en": "Injects faults (clicks, dropouts, crackle, clipping, plosives, hum) at random times to locate them"
+    },
+    "salas": [
+      "s33 n9",
+      "s35",
+      "s64 n3",
+      "s82 n8"
+    ],
+    "archivos": {
+      "wclap": "ap_fallos.wclap.tar.gz",
+      "vst3": "ap_fallos_vst3_mac.zip",
+      "au": "ap_fallos_au_mac.zip"
+    }
+  },
+  {
+    "id": "ap_afinacion",
+    "nombre": "AP Afinación y Tiempo",
+    "version": "1.0.0",
+    "descripcion": {
+      "es": "Desafinación en cents (±50) y retraso (0-80 ms), a la vista u ocultos por semilla para adivinar",
+      "en": "Detune in cents (±50) and delay (0-80 ms), visible or hidden by seed to guess"
+    },
+    "salas": [
+      "s13",
+      "s54 n5",
+      "s55"
+    ],
+    "archivos": {
+      "wclap": "ap_afinacion.wclap.tar.gz",
+      "vst3": "ap_afinacion_vst3_mac.zip",
+      "au": "ap_afinacion_au_mac.zip"
+    }
+  }
+]
