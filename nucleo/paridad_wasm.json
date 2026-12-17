@@ -2,11 +2,11 @@
  "que": "Para el primer ensayo de cada uno de los 310 niveles (semilla 2026), la descripción, el audio de cada parte (con su huella FNV-1a) y el veredicto del juez son idénticos en C++ nativo y en WebAssembly.",
  "referencia": "nucleo/bin/ec (clang nativo) frente a web/public/nucleo/ec.wasm (@yowasp/clang, wasm32), ambos con -ffp-contract=off y la matemática propia gm::mat",
  "porque": "Con la misma semilla, el estudiante en el navegador, el tutor que repite un examen y los videos del curso deben oír exactamente el mismo sonido.",
- "fecha": "2026-12-15T05:44:41.265Z",
+ "fecha": "2026-12-17T17:25:48.916Z",
  "niveles": 310,
  "partes": 715,
  "fallidos": 0,
- "segundos": 85,
+ "segundos": 92,
  "casos": [
   {
    "sala": "s11",
